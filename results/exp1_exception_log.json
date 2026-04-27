@@ -1,0 +1,10 @@
+[
+  {
+    "check": "missing_data",
+    "details": "{'counts': {'SPXT': 6513, 'SP5LVIT': 8644, 'SPXEWTR': 8644, 'SPXMRTUT': 8644}, 'pass': False}"
+  },
+  {
+    "check": "one_winner_per_cycle",
+    "details": "{'n_cycles': 401, 'n_with_winner': 78, 'pass': False}"
+  }
+]
